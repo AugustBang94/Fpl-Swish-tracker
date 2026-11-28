@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T06:29:37.947Z",
+  "last_updated": "2026-11-28T15:46:42.963Z",
   "current_gameweek": 12,
   "standings": {
     "results": [
@@ -196,7 +196,7 @@
       {
         "player_name": "Jakob Hammarström",
         "entry_name": "abujawad1948",
-        "total": 691,
+        "total": 693,
         "event_total": 0,
         "entry": 240747,
         "rank": 2,
@@ -386,7 +386,7 @@
       {
         "player_name": "Elias Håkansson",
         "entry_name": "Restored",
-        "total": 652,
+        "total": 659,
         "event_total": 0,
         "entry": 1703536,
         "rank": 3,
@@ -956,7 +956,7 @@
       {
         "player_name": "Oscar Jonsson",
         "entry_name": "Owen's Team",
-        "total": 598,
+        "total": 599,
         "event_total": 2,
         "entry": 5475077,
         "rank": 6,
@@ -1336,7 +1336,7 @@
       {
         "player_name": "Fredrik Lillbäck",
         "entry_name": "Bruses",
-        "total": 554,
+        "total": 557,
         "event_total": 0,
         "entry": 1102453,
         "rank": 8,
@@ -1526,7 +1526,7 @@
       {
         "player_name": "August Bång",
         "entry_name": "Ricardo23",
-        "total": 530,
+        "total": 533,
         "event_total": 6,
         "entry": 2373878,
         "rank": 9,
