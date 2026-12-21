@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T11:30:35.721Z",
+  "last_updated": "2026-12-21T20:46:40.296Z",
   "current_gameweek": 16,
   "standings": {
     "results": [
       {
         "player_name": "Samuel Rosqvist",
         "entry_name": "Pipo",
-        "total": 1023,
+        "total": 1033,
         "event_total": 55,
         "entry": 4000088,
         "rank": 1,
@@ -256,7 +256,7 @@
       {
         "player_name": "Jakob Hammarström",
         "entry_name": "abujawad1948",
-        "total": 973,
+        "total": 974,
         "event_total": 71,
         "entry": 240747,
         "rank": 2,
@@ -756,7 +756,7 @@
       {
         "player_name": "Sebastian Bonasoni",
         "entry_name": "Autowin",
-        "total": 935,
+        "total": 936,
         "event_total": 71,
         "entry": 2571381,
         "rank": 4,
@@ -989,12 +989,12 @@
           {
             "event": 16,
             "points": 71,
-            "total_points": 918,
+            "total_points": 935,
             "rank": 4155792,
             "rank_sort": 4164612,
-            "overall_rank": 1733513,
+            "overall_rank": 2098405,
             "percentile_rank": 40,
-            "overall_rank_percentage": "15",
+            "overall_rank_percentage": "18",
             "bank": 29,
             "value": 1028,
             "event_transfers": 2,
@@ -1506,7 +1506,7 @@
       {
         "player_name": "Oscar Jonsson",
         "entry_name": "Owen's Team",
-        "total": 848,
+        "total": 849,
         "event_total": 50,
         "entry": 5475077,
         "rank": 7,
@@ -1756,7 +1756,7 @@
       {
         "player_name": "Anton Ström",
         "entry_name": "retribution �",
-        "total": 845,
+        "total": 847,
         "event_total": 59,
         "entry": 159609,
         "rank": 8,
