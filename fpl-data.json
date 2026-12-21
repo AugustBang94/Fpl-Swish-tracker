@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T03:55:38.018Z",
+  "last_updated": "2026-12-21T11:30:35.721Z",
   "current_gameweek": 16,
   "standings": {
     "results": [
@@ -1989,12 +1989,12 @@
           {
             "event": 16,
             "points": 59,
-            "total_points": 815,
+            "total_points": 845,
             "rank": 6525089,
             "rank_sort": 6525934,
-            "overall_rank": 5586855,
+            "overall_rank": 5383358,
             "percentile_rank": 60,
-            "overall_rank_percentage": "49",
+            "overall_rank_percentage": "47",
             "bank": 46,
             "value": 1008,
             "event_transfers": 0,
