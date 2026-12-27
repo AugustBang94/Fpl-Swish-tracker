@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-27T17:59:48.685Z",
+  "last_updated": "2026-12-27T22:04:05.822Z",
   "current_gameweek": 17,
   "standings": {
     "results": [
       {
         "player_name": "Samuel Rosqvist",
         "entry_name": "Pipo",
-        "total": 1111,
-        "event_total": 60,
+        "total": 1113,
+        "event_total": 68,
         "entry": 4000088,
         "rank": 1,
         "history": [
@@ -253,13 +253,13 @@
           },
           {
             "event": 17,
-            "points": 60,
-            "total_points": 1045,
-            "rank": 1245966,
-            "rank_sort": 1281515,
-            "overall_rank": 131787,
-            "percentile_rank": 15,
-            "overall_rank_percentage": "1",
+            "points": 68,
+            "total_points": 1105,
+            "rank": 2602781,
+            "rank_sort": 2655941,
+            "overall_rank": 100446,
+            "percentile_rank": 25,
+            "overall_rank_percentage": "0.9",
             "bank": 2,
             "value": 1019,
             "event_transfers": 0,
@@ -271,8 +271,8 @@
       {
         "player_name": "Jakob Hammarström",
         "entry_name": "abujawad1948",
-        "total": 1052,
-        "event_total": 41,
+        "total": 1054,
+        "event_total": 79,
         "entry": 240747,
         "rank": 2,
         "history": [
@@ -518,13 +518,13 @@
           },
           {
             "event": 17,
-            "points": 41,
-            "total_points": 975,
-            "rank": 6694023,
-            "rank_sort": 6695345,
-            "overall_rank": 1106701,
-            "percentile_rank": 60,
-            "overall_rank_percentage": "10",
+            "points": 79,
+            "total_points": 1016,
+            "rank": 738974,
+            "rank_sort": 739809,
+            "overall_rank": 1389155,
+            "percentile_rank": 10,
+            "overall_rank_percentage": "12",
             "bank": 8,
             "value": 1009,
             "event_transfers": 2,
@@ -536,8 +536,8 @@
       {
         "player_name": "Sebastian Bonasoni",
         "entry_name": "Autowin",
-        "total": 1011,
-        "event_total": 34,
+        "total": 1020,
+        "event_total": 81,
         "entry": 2571381,
         "rank": 3,
         "history": [
@@ -783,26 +783,26 @@
           },
           {
             "event": 17,
-            "points": 34,
-            "total_points": 939,
-            "rank": 8336191,
-            "rank_sort": 8342523,
-            "overall_rank": 2128786,
-            "percentile_rank": 75,
-            "overall_rank_percentage": "19",
+            "points": 81,
+            "total_points": 973,
+            "rank": 532267,
+            "rank_sort": 538323,
+            "overall_rank": 2696089,
+            "percentile_rank": 5,
+            "overall_rank_percentage": "24",
             "bank": 20,
             "value": 1025,
             "event_transfers": 1,
             "event_transfers_cost": 0,
-            "points_on_bench": 2
+            "points_on_bench": 5
           }
         ]
       },
       {
         "player_name": "Elias Håkansson",
         "entry_name": "Restored",
-        "total": 1009,
-        "event_total": 55,
+        "total": 1010,
+        "event_total": 65,
         "entry": 1703536,
         "rank": 4,
         "history": [
@@ -1048,26 +1048,26 @@
           },
           {
             "event": 17,
-            "points": 55,
-            "total_points": 945,
-            "rank": 2340009,
-            "rank_sort": 2360103,
-            "overall_rank": 1926318,
-            "percentile_rank": 25,
-            "overall_rank_percentage": "17",
+            "points": 65,
+            "total_points": 1000,
+            "rank": 3471366,
+            "rank_sort": 3496525,
+            "overall_rank": 1820839,
+            "percentile_rank": 35,
+            "overall_rank_percentage": "16",
             "bank": 1,
             "value": 1018,
             "event_transfers": 0,
             "event_transfers_cost": 0,
-            "points_on_bench": 10
+            "points_on_bench": 13
           }
         ]
       },
       {
         "player_name": "Emil Jönsson",
         "entry_name": "Arystan",
-        "total": 979,
-        "event_total": 57,
+        "total": 981,
+        "event_total": 64,
         "entry": 4915802,
         "rank": 5,
         "history": [
@@ -1313,26 +1313,26 @@
           },
           {
             "event": 17,
-            "points": 57,
-            "total_points": 917,
-            "rank": 1865670,
-            "rank_sort": 1919977,
-            "overall_rank": 2911290,
-            "percentile_rank": 20,
-            "overall_rank_percentage": "26",
+            "points": 64,
+            "total_points": 974,
+            "rank": 3791734,
+            "rank_sort": 3873161,
+            "overall_rank": 2681368,
+            "percentile_rank": 35,
+            "overall_rank_percentage": "24",
             "bank": 1,
             "value": 1044,
             "event_transfers": 0,
             "event_transfers_cost": 0,
-            "points_on_bench": 10
+            "points_on_bench": 12
           }
         ]
       },
       {
         "player_name": "Fredrik Lillbäck",
         "entry_name": "Bruses",
-        "total": 932,
-        "event_total": 43,
+        "total": 940,
+        "event_total": 61,
         "entry": 1102453,
         "rank": 6,
         "history": [
@@ -1578,26 +1578,26 @@
           },
           {
             "event": 17,
-            "points": 43,
-            "total_points": 883,
-            "rank": 6129808,
-            "rank_sort": 6135315,
-            "overall_rank": 4183057,
-            "percentile_rank": 55,
-            "overall_rank_percentage": "37",
+            "points": 61,
+            "total_points": 922,
+            "rank": 5078690,
+            "rank_sort": 5085367,
+            "overall_rank": 4497803,
+            "percentile_rank": 45,
+            "overall_rank_percentage": "39",
             "bank": 3,
             "value": 1003,
             "event_transfers": 2,
             "event_transfers_cost": 4,
-            "points_on_bench": 7
+            "points_on_bench": 8
           }
         ]
       },
       {
         "player_name": "Oscar Jonsson",
         "entry_name": "Owen's Team",
-        "total": 931,
-        "event_total": 41,
+        "total": 933,
+        "event_total": 68,
         "entry": 5475077,
         "rank": 7,
         "history": [
@@ -1843,13 +1843,13 @@
           },
           {
             "event": 17,
-            "points": 41,
-            "total_points": 865,
-            "rank": 6464489,
-            "rank_sort": 6541889,
-            "overall_rank": 4836004,
-            "percentile_rank": 60,
-            "overall_rank_percentage": "42",
+            "points": 68,
+            "total_points": 906,
+            "rank": 2602781,
+            "rank_sort": 2677040,
+            "overall_rank": 5019793,
+            "percentile_rank": 25,
+            "overall_rank_percentage": "44",
             "bank": 0,
             "value": 993,
             "event_transfers": 0,
@@ -1861,8 +1861,8 @@
       {
         "player_name": "Anton Ström",
         "entry_name": "retribution �",
-        "total": 911,
-        "event_total": 57,
+        "total": 917,
+        "event_total": 68,
         "entry": 159609,
         "rank": 8,
         "history": [
@@ -2108,26 +2108,26 @@
           },
           {
             "event": 17,
-            "points": 57,
-            "total_points": 849,
-            "rank": 1865670,
-            "rank_sort": 1867170,
-            "overall_rank": 5423379,
-            "percentile_rank": 20,
-            "overall_rank_percentage": "48",
+            "points": 68,
+            "total_points": 906,
+            "rank": 2602781,
+            "rank_sort": 2604562,
+            "overall_rank": 5021862,
+            "percentile_rank": 25,
+            "overall_rank_percentage": "44",
             "bank": 46,
             "value": 1008,
             "event_transfers": 0,
             "event_transfers_cost": 0,
-            "points_on_bench": 13
+            "points_on_bench": 15
           }
         ]
       },
       {
         "player_name": "August Bång",
         "entry_name": "Ricardo23",
-        "total": 812,
-        "event_total": 36,
+        "total": 816,
+        "event_total": 58,
         "entry": 2373878,
         "rank": 9,
         "history": [
@@ -2373,18 +2373,18 @@
           },
           {
             "event": 17,
-            "points": 36,
-            "total_points": 758,
-            "rank": 7732735,
-            "rank_sort": 7758251,
-            "overall_rank": 8137591,
-            "percentile_rank": 70,
+            "points": 58,
+            "total_points": 794,
+            "rank": 5834291,
+            "rank_sort": 5872759,
+            "overall_rank": 8085360,
+            "percentile_rank": 55,
             "overall_rank_percentage": "71",
             "bank": 0,
             "value": 985,
             "event_transfers": 0,
             "event_transfers_cost": 0,
-            "points_on_bench": 10
+            "points_on_bench": 11
           }
         ]
       }
@@ -2417,8 +2417,8 @@
     },
     {
       "gameweek": 17,
-      "loser": "Sebastian Bonasoni",
-      "points": 34,
+      "loser": "August Bång",
+      "points": 58,
       "swishAmount": 30
     }
   ]
